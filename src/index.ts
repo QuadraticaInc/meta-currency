@@ -7,24 +7,24 @@ export interface CurrencyMetadata {
 
 export function getCurrencyMetadata(
   isoCode: string,
-  locale: string = "en-US",
+  locale: string = 'en-US',
 ): CurrencyMetadata {
   const code = isoCode.toUpperCase();
 
-  const displayNames = new Intl.DisplayNames([locale], { type: "currency" });
+  const displayNames = new Intl.DisplayNames([locale], { type: 'currency' });
   const fullName = displayNames.of(code) ?? code;
 
   const parts = new Intl.NumberFormat(locale, {
-    style: "currency",
+    style: 'currency',
     currency: code,
-    currencyDisplay: "narrowSymbol",
+    currencyDisplay: 'narrowSymbol',
   }).formatToParts(0);
-  const symbol = parts.find((p) => p.type === "currency")?.value ?? code;
+  const symbol = parts.find((p) => p.type === 'currency')?.value ?? code;
 
   return {
     code,
     fullName,
     symbol,
-    emoji: "",
+    emoji: '',
   };
 }
