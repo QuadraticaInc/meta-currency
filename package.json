@@ -2,6 +2,7 @@
   "name": "@quadratica/meta-currency",
   "version": "1.0.0",
   "description": "Utility to retrieve universal currency metadata using built-in Intl APIs",
+  "license": "MIT",
   "main": "dist/index.js",
   "types": "dist/index.d.ts",
   "files": [

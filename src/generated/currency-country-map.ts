@@ -5,18 +5,23 @@
 // countries: all country codes that officially use this currency.
 
 export interface CurrencyCountryEntry {
-  primary: string;
-  countries: string[];
+  primary: string
+  countries: string[]
 }
 
-export const currencyCountryMap: Readonly<Record<string, CurrencyCountryEntry>> = {
+export const currencyCountryMap: Readonly<
+  Record<string, CurrencyCountryEntry>
+> = {
   AED: { primary: 'AE', countries: ['AE'] },
   AFN: { primary: 'AF', countries: ['AF'] },
   ALL: { primary: 'AL', countries: ['AL'] },
   AMD: { primary: 'AM', countries: ['AM'] },
   AOA: { primary: 'AO', countries: ['AO'] },
   ARS: { primary: 'AR', countries: ['AR'] },
-  AUD: { primary: 'AU', countries: ['AU', 'CC', 'CX', 'HM', 'KI', 'NF', 'NR', 'TV'] },
+  AUD: {
+    primary: 'AU',
+    countries: ['AU', 'CC', 'CX', 'HM', 'KI', 'NF', 'NR', 'TV'],
+  },
   AWG: { primary: 'AW', countries: ['AW'] },
   AZN: { primary: 'AZ', countries: ['AZ'] },
   BAM: { primary: 'BA', countries: ['BA'] },
@@ -55,7 +60,48 @@ export const currencyCountryMap: Readonly<Record<string, CurrencyCountryEntry>> 
   EGP: { primary: 'EG', countries: ['EG'] },
   ERN: { primary: 'ER', countries: ['ER'] },
   ETB: { primary: 'ET', countries: ['ET'] },
-  EUR: { primary: 'EU', countries: ['AD', 'AT', 'AX', 'BE', 'BG', 'BL', 'CY', 'DE', 'EE', 'ES', 'FI', 'FR', 'GF', 'GP', 'GR', 'HR', 'IE', 'IT', 'LT', 'LU', 'LV', 'MC', 'ME', 'MF', 'MQ', 'MT', 'NL', 'PM', 'PT', 'RE', 'SI', 'SK', 'SM', 'TF', 'VA', 'XK', 'YT'] },
+  EUR: {
+    primary: 'EU',
+    countries: [
+      'AD',
+      'AT',
+      'AX',
+      'BE',
+      'BG',
+      'BL',
+      'CY',
+      'DE',
+      'EE',
+      'ES',
+      'FI',
+      'FR',
+      'GF',
+      'GP',
+      'GR',
+      'HR',
+      'IE',
+      'IT',
+      'LT',
+      'LU',
+      'LV',
+      'MC',
+      'ME',
+      'MF',
+      'MQ',
+      'MT',
+      'NL',
+      'PM',
+      'PT',
+      'RE',
+      'SI',
+      'SK',
+      'SM',
+      'TF',
+      'VA',
+      'XK',
+      'YT',
+    ],
+  },
   FJD: { primary: 'FJ', countries: ['FJ'] },
   FKP: { primary: 'FK', countries: ['FK'] },
   GBP: { primary: 'GB', countries: ['GB', 'GG', 'IM', 'JE'] },
@@ -152,7 +198,30 @@ export const currencyCountryMap: Readonly<Record<string, CurrencyCountryEntry>> 
   TZS: { primary: 'TZ', countries: ['TZ'] },
   UAH: { primary: 'UA', countries: ['UA'] },
   UGX: { primary: 'UG', countries: ['UG'] },
-  USD: { primary: 'US', countries: ['AS', 'BQ', 'EC', 'FM', 'GU', 'HT', 'IO', 'MH', 'MP', 'PA', 'PR', 'PW', 'SV', 'TC', 'TL', 'UM', 'US', 'VG', 'VI'] },
+  USD: {
+    primary: 'US',
+    countries: [
+      'AS',
+      'BQ',
+      'EC',
+      'FM',
+      'GU',
+      'HT',
+      'IO',
+      'MH',
+      'MP',
+      'PA',
+      'PR',
+      'PW',
+      'SV',
+      'TC',
+      'TL',
+      'UM',
+      'US',
+      'VG',
+      'VI',
+    ],
+  },
   USN: { primary: 'US', countries: ['US'] },
   UYI: { primary: 'UY', countries: ['UY'] },
   UYU: { primary: 'UY', countries: ['UY'] },
@@ -164,12 +233,18 @@ export const currencyCountryMap: Readonly<Record<string, CurrencyCountryEntry>> 
   VUV: { primary: 'VU', countries: ['VU'] },
   WST: { primary: 'WS', countries: ['WS'] },
   XAF: { primary: 'CF', countries: ['CF', 'CG', 'CM', 'GA', 'GQ', 'TD'] },
-  XCD: { primary: '🏳', countries: ['AG', 'AI', 'DM', 'GD', 'KN', 'LC', 'MS', 'VC'] },
+  XCD: {
+    primary: '🏳',
+    countries: ['AG', 'AI', 'DM', 'GD', 'KN', 'LC', 'MS', 'VC'],
+  },
   XCG: { primary: '🏳', countries: ['CW', 'SX'] },
-  XOF: { primary: '🏳', countries: ['BF', 'BJ', 'CI', 'GW', 'ML', 'NE', 'SN', 'TG'] },
+  XOF: {
+    primary: '🏳',
+    countries: ['BF', 'BJ', 'CI', 'GW', 'ML', 'NE', 'SN', 'TG'],
+  },
   XPF: { primary: '🏳', countries: ['NC', 'PF', 'WF'] },
   YER: { primary: 'YE', countries: ['YE'] },
   ZAR: { primary: 'ZA', countries: ['LS', 'NA', 'ZA'] },
   ZMW: { primary: 'ZM', countries: ['ZM'] },
   ZWG: { primary: 'ZW', countries: ['ZW'] },
-};
+}
