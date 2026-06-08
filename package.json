@@ -1,0 +1,20 @@
+{
+  "name": "@quadratica/meta-currency",
+  "version": "1.0.0",
+  "description": "Utility to retrieve universal currency metadata using built-in Intl APIs",
+  "main": "dist/index.js",
+  "types": "dist/index.d.ts",
+  "files": [
+    "dist"
+  ],
+  "scripts": {
+    "build": "tsc",
+    "dev": "tsc --watch",
+    "test": "vitest run",
+    "test:watch": "vitest"
+  },
+  "devDependencies": {
+    "typescript": "^5.4.5",
+    "vitest": "^4.1.8"
+  }
+}
